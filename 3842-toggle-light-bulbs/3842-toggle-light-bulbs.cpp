@@ -1,16 +1,14 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int, bool> toggle; // bool hme btayega ki on h ya off
-        // false -> off
-        // true -> on 
+        unordered_map<int, bool> toggle;  
 
         for(auto x : bulbs){
             if(toggle[x] == true){
-                toggle[x] = false; // off krdo
+                toggle[x] = false; 
             }
             else{
-                toggle[x] = true; // on krdo
+                toggle[x] = true;
             }
         }
 
